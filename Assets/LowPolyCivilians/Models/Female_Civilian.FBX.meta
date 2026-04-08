@@ -1,0 +1,132 @@
+fileFormatVersion: 2
+guid: fd0eaa2e85dc89c40abb7cfb97caa5d8
+ModelImporter:
+  serializedVersion: 20300
+  internalIDToNameTable:
+  - first:
+      43: 4300000
+    second: FemaleCivilian
+  - first:
+      74: 1827226128182048838
+    second: Take 001
+  externalObjects: {}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 0
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importVisibility: 0
+    importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    fileIdsGeneration: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    meshOptimizationFlags: -1
+    indexFormat: 1
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 0
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 4
+    normalCalculationMode: 0
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 1
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips:
+  - dc3e2335a4f7f634a9c9976be9d6bca6
+  - f27ab0a298556da4bacad18b25f7f525
+  - f3f5a7d53cd9b2c40b3c4d41a7ce76f6
+  - 9eda83bbbb286b746836d5109a2dbd83
+  - 24e7d1c1d3d80ca4caa5bf2c280bb693
+  - 9dd924637ef9fbc4e8433543a8d932bb
+  - b3126fa956e23e24d8bf203cbed648ec
+  - bf0d9aee54406c247809589dbc2f6901
+  - fb487e31a28035e4c8f227b8224b31f3
+  - d9e3d7627bc21504d85506b4217f73be
+  - e899665142504ba43a42d46e766d3525
+  - a9d0166ee0b34cb4fbdc7c883cc32322
+  - 541856005ae0d06498c74c2e4ccf39ad
+  - 202b4c4018c98e84ea152c78969ca75b
+  - ec6bff55a9f0f924782f3d21201fd918
+  - 8000aa025dee99b479bec9889578babf
+  - b7eea10d548c62745bdbbc4e8522f8cf
+  - 490771784f220b04aab66691a5dc122e
+  - 700d87bbd68dd464cabf8f2335d81350
+  - d6f09884daae2384d8b35cdeb3c0a766
+  - 2cc15b68ea9f9c34598ab7999c9364db
+  - 881c6d3af6b5a0a4ba96b991dc49d792
+  - 1e2523d7de919b4498e064835e3b8564
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 1
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 0
+  remapMaterialsIfMaterialImportModeIsNone: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

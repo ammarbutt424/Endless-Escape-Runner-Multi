@@ -1,0 +1,18 @@
+Converting script [1 / 1]	[\Scripts\Characters\CharacterInputController.cs]
+	Fragments : 9
+		[ 0] : Line:  184	InputMethod   GetKeyDown          	(KeyCode.LeftArrow)
+		[ 1] : Line:  188	InputMethod   GetKeyDown          	(KeyCode.RightArrow)
+		[ 2] : Line:  192	InputMethod   GetKeyDown          	(KeyCode.UpArrow)
+		[ 3] : Line:  196	InputMethod   GetKeyDown          	(KeyCode.DownArrow)
+		[ 4] : Line:  203	InputProperty touchCount          
+		[ 5] : Line:  207	InputMethod   GetTouch            	(0)
+		[ 6] : Line:  244	InputMethod   GetTouch            	(0)
+		[ 7] : Line:  246	InputMethod   GetTouch            	(0)
+		[ 8] : Line:  249	InputMethod   GetTouch            	(0)
+
+
+1 scripts modified!
+Overwriting actual scripts...
+	[0 / 1] from  [F:/Yasir/Unity_projects/Endless Runner Tutorial/CF2-Data/Script-Backups/2023-11-20-18-19\Assets-After/\Scripts\Characters\CharacterInputController.cs] to [F:/Yasir/Unity_projects/Endless Runner Tutorial/Assets/\Scripts\Characters\CharacterInputController.cs]
+
+Overwriting COMPLETED!
